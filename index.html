@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ember & Oak Kitchen — Modern American Dining | Jacksonville, FL</title>
+  <meta name="description" content="Ember & Oak Kitchen serves wood-fired modern American cuisine in the heart of Jacksonville, FL. Reserve your table today.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">Ember<span>&</span>Oak</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#reserve" class="nav-cta">Reserve</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <p class="hero-pre animate-in">EST. 2019 — JACKSONVILLE, FL</p>
+      <h1 class="hero-title animate-in">Ember &amp; Oak<br><span>Kitchen</span></h1>
+      <p class="hero-sub animate-in">Wood-fired flavors. Locally sourced ingredients.<br>A dining experience crafted with soul.</p>
+      <div class="hero-ctas animate-in">
+        <a href="#menu" class="btn btn-primary">View Menu</a>
+        <a href="#reserve" class="btn btn-outline">Reserve a Table</a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </a>
+  </header>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <div class="about-img-placeholder">
+            <svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="500" rx="12" fill="#2a1f14"/>
+              <circle cx="200" cy="200" r="80" stroke="#d4a054" stroke-width="2" fill="none" opacity=".3"/>
+              <circle cx="200" cy="200" r="50" stroke="#d4a054" stroke-width="1" fill="none" opacity=".2"/>
+              <text x="200" y="195" text-anchor="middle" fill="#d4a054" font-size="48">🔥</text>
+              <text x="200" y="240" text-anchor="middle" fill="#d4a054" font-family="serif" font-size="14" opacity=".6">SINCE 2019</text>
+              <rect x="120" y="320" width="160" height="1" fill="#d4a054" opacity=".3"/>
+              <text x="200" y="360" text-anchor="middle" fill="#c8b89a" font-family="serif" font-size="12" opacity=".5">INTERIOR PHOTO</text>
+              <text x="200" y="380" text-anchor="middle" fill="#c8b89a" font-family="serif" font-size="12" opacity=".5">PLACEHOLDER</text>
+            </svg>
+          </div>
+          <div class="about-badge">
+            <span class="about-badge-num">5</span>
+            <span class="about-badge-text">Years of<br>Excellence</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-label">Our Story</p>
+          <h2 class="section-title">Where Fire Meets<br>Craft</h2>
+          <p class="about-lead">Born from a love of open flame and honest ingredients, Ember & Oak Kitchen brings the art of wood-fired cooking to Jacksonville's vibrant food scene.</p>
+          <p>Chef Marcus Holloway spent a decade traveling the American South, studying the deep traditions of live-fire cooking — from Texas smokehouses to Carolina oyster roasts. In 2019, he brought that passion home to Jacksonville, opening a space where the crackle of oak and the glow of ember set the tone for every dish.</p>
+          <p>Every plate tells a story of local farms, seasonal harvests, and the primal magic of cooking over flame. We partner with Northeast Florida's finest purveyors to bring you ingredients at their peak — transformed by fire, served with heart.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Locally Sourced</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">Oak</span>
+              <span class="stat-label">Wood-Fired</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">Daily</span>
+              <span class="stat-label">Fresh Menu</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Divider -->
+  <div class="divider">
+    <div class="container">
+      <div class="divider-inner">
+        <span>★</span>
+        <span class="divider-text">"The best meal I've had in Jacksonville. Period." — Jacksonville Magazine</span>
+        <span>★</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menu -->
+  <section class="section menu" id="menu">
+    <div class="container">
+      <p class="section-label center">The Menu</p>
+      <h2 class="section-title center">Crafted by Flame</h2>
+      <p class="section-subtitle center">A seasonal selection of our favorites. Full menu available in-house.</p>
+
+      <div class="menu-tabs">
+        <button class="menu-tab active" data-tab="starters">Starters</button>
+        <button class="menu-tab" data-tab="mains">Mains</button>
+        <button class="menu-tab" data-tab="desserts">Desserts</button>
+        <button class="menu-tab" data-tab="drinks">Drinks</button>
+      </div>
+
+      <div class="menu-panels">
+        <div class="menu-panel active" id="tab-starters">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Ember-Roasted Bone Marrow</h3>
+                <span class="menu-price">$18</span>
+              </div>
+              <p>Herb gremolata, grilled sourdough, smoked sea salt</p>
+              <span class="menu-tag">Chef's Pick</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Charred Octopus</h3>
+                <span class="menu-price">$22</span>
+              </div>
+              <p>Romesco, crispy potatoes, pickled Fresno chili</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Wood-Fired Burrata</h3>
+                <span class="menu-price">$16</span>
+              </div>
+              <p>Heirloom tomatoes, basil oil, balsamic reduction, crostini</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Smoked Beet Tartare</h3>
+                <span class="menu-price">$14</span>
+              </div>
+              <p>Goat cheese mousse, candied walnuts, micro greens</p>
+              <span class="menu-tag veg">Vegetarian</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="tab-mains">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Oak-Grilled Ribeye 16oz</h3>
+                <span class="menu-price">$52</span>
+              </div>
+              <p>Bone-in, ember-roasted garlic butter, charred broccolini, duck fat fries</p>
+              <span class="menu-tag">Signature</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Whole Roasted Branzino</h3>
+                <span class="menu-price">$38</span>
+              </div>
+              <p>Lemon, capers, herb salsa verde, grilled fennel</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Smoked Half Chicken</h3>
+                <span class="menu-price">$32</span>
+              </div>
+              <p>12-hour brine, peach glaze, cornbread stuffing, collard greens</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Wild Mushroom Risotto</h3>
+                <span class="menu-price">$28</span>
+              </div>
+              <p>Truffle oil, aged parmesan, fire-roasted shiitake, chive oil</p>
+              <span class="menu-tag veg">Vegetarian</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="tab-desserts">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Smoked Chocolate Torte</h3>
+                <span class="menu-price">$14</span>
+              </div>
+              <p>Valrhona dark chocolate, smoked salt caramel, vanilla bean ice cream</p>
+              <span class="menu-tag">Chef's Pick</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Ember-Blistered Peach Cobbler</h3>
+                <span class="menu-price">$12</span>
+              </div>
+              <p>Brown butter streusel, bourbon cream, candied pecans</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Crème Brûlée</h3>
+                <span class="menu-price">$11</span>
+              </div>
+              <p>Torched tableside, Madagascar vanilla, seasonal fruit</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Artisan Cheese Board</h3>
+                <span class="menu-price">$18</span>
+              </div>
+              <p>Local and imported selections, honeycomb, fig compote, crackers</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="tab-drinks">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Smoked Old Fashioned</h3>
+                <span class="menu-price">$16</span>
+              </div>
+              <p>Bulleit bourbon, oak smoke, demerara, Angostura, flamed orange</p>
+              <span class="menu-tag">Signature</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Ember Mule</h3>
+                <span class="menu-price">$14</span>
+              </div>
+              <p>Charcoal-infused vodka, ginger beer, lime, activated charcoal</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Oak Barrel Negroni</h3>
+                <span class="menu-price">$15</span>
+              </div>
+              <p>Barrel-aged gin, Campari, sweet vermouth, orange peel</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <h3>Seasonal Sangria</h3>
+                <span class="menu-price">$12</span>
+              </div>
+              <p>Red or white, fresh fruit, house-made simple syrup</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Strip -->
+  <div class="gallery-strip">
+    <div class="gallery-track">
+      <div class="gallery-item" style="--accent: #d4a054"><div class="gallery-placeholder">🥩<br><small>Wood-Fired Ribeye</small></div></div>
+      <div class="gallery-item" style="--accent: #8b6914"><div class="gallery-placeholder">🍷<br><small>Curated Wine List</small></div></div>
+      <div class="gallery-item" style="--accent: #c17817"><div class="gallery-placeholder">🔥<br><small>Open Kitchen</small></div></div>
+      <div class="gallery-item" style="--accent: #a0522d"><div class="gallery-placeholder">🍽️<br><small>Intimate Dining</small></div></div>
+      <div class="gallery-item" style="--accent: #d4a054"><div class="gallery-placeholder">🌿<br><small>Farm Partners</small></div></div>
+    </div>
+  </div>
+
+  <!-- Hours & Location -->
+  <section class="section hours" id="hours">
+    <div class="container">
+      <div class="hours-grid">
+        <div class="hours-info">
+          <p class="section-label">Visit Us</p>
+          <h2 class="section-title">Hours &amp;<br>Location</h2>
+          <div class="hours-table">
+            <div class="hours-row">
+              <span>Monday — Tuesday</span>
+              <span>Closed</span>
+            </div>
+            <div class="hours-row">
+              <span>Wednesday — Thursday</span>
+              <span>5:00 PM — 10:00 PM</span>
+            </div>
+            <div class="hours-row">
+              <span>Friday — Saturday</span>
+              <span>5:00 PM — 11:00 PM</span>
+            </div>
+            <div class="hours-row">
+              <span>Sunday</span>
+              <span>10:00 AM — 3:00 PM</span>
+            </div>
+            <div class="hours-row highlight">
+              <span>Sunday Brunch</span>
+              <span>10:00 AM — 2:00 PM</span>
+            </div>
+          </div>
+          <div class="hours-address">
+            <p><strong>Ember & Oak Kitchen</strong></p>
+            <p>1247 Oak Street</p>
+            <p>Jacksonville, FL 32204</p>
+            <p><a href="tel:+19045551247">(904) 555-1247</a></p>
+            <p><a href="mailto:hello@emberandoak.com">hello@emberandoak.com</a></p>
+          </div>
+        </div>
+        <div class="hours-map">
+          <div class="map-placeholder">
+            <svg viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="600" height="400" rx="12" fill="#1a1410"/>
+              <!-- Grid lines -->
+              <line x1="0" y1="80" x2="600" y2="80" stroke="#2a2018" stroke-width="1"/>
+              <line x1="0" y1="160" x2="600" y2="160" stroke="#2a2018" stroke-width="1"/>
+              <line x1="0" y1="240" x2="600" y2="240" stroke="#2a2018" stroke-width="1"/>
+              <line x1="0" y1="320" x2="600" y2="320" stroke="#2a2018" stroke-width="1"/>
+              <line x1="120" y1="0" x2="120" y2="400" stroke="#2a2018" stroke-width="1"/>
+              <line x1="240" y1="0" x2="240" y2="400" stroke="#2a2018" stroke-width="1"/>
+              <line x1="360" y1="0" x2="360" y2="400" stroke="#2a2018" stroke-width="1"/>
+              <line x1="480" y1="0" x2="480" y2="400" stroke="#2a2018" stroke-width="1"/>
+              <!-- Roads -->
+              <line x1="50" y1="200" x2="550" y2="200" stroke="#3a3020" stroke-width="8"/>
+              <line x1="300" y1="50" x2="300" y2="350" stroke="#3a3020" stroke-width="8"/>
+              <line x1="100" y1="120" x2="500" y2="120" stroke="#2a2018" stroke-width="4"/>
+              <line x1="180" y1="50" x2="180" y2="350" stroke="#2a2018" stroke-width="4"/>
+              <line x1="420" y1="100" x2="420" y2="300" stroke="#2a2018" stroke-width="4"/>
+              <!-- Location pin -->
+              <circle cx="300" cy="185" r="24" fill="#d4a054" opacity=".2"/>
+              <circle cx="300" cy="185" r="12" fill="#d4a054"/>
+              <circle cx="300" cy="185" r="5" fill="#1a1410"/>
+              <text x="300" y="240" text-anchor="middle" fill="#d4a054" font-family="serif" font-size="11">OAK STREET</text>
+              <text x="300" y="260" text-anchor="middle" fill="#c8b89a" font-family="sans-serif" font-size="10" opacity=".5">Jacksonville, FL 32204</text>
+            </svg>
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="map-link">Open in Google Maps →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation -->
+  <section class="section reserve" id="reserve">
+    <div class="container">
+      <div class="reserve-wrap">
+        <div class="reserve-info">
+          <p class="section-label">Reserve</p>
+          <h2 class="section-title">Your Table<br>Awaits</h2>
+          <p>Join us for an unforgettable evening of wood-fired cuisine. For parties of 8 or more, please call us directly.</p>
+          <div class="reserve-features">
+            <div class="reserve-feat">
+              <span class="feat-icon">🔥</span>
+              <div>
+                <strong>Open Kitchen Seating</strong>
+                <p>Watch our chefs work the flames</p>
+              </div>
+            </div>
+            <div class="reserve-feat">
+              <span class="feat-icon">🌿</span>
+              <div>
+                <strong>Garden Patio</strong>
+                <p>Al fresco dining under string lights</p>
+              </div>
+            </div>
+            <div class="reserve-feat">
+              <span class="feat-icon">🍷</span>
+              <div>
+                <strong>Private Dining Room</strong>
+                <p>Intimate space for special occasions</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reserve-form-wrap" id="contact">
+          <form class="reserve-form" action="https://formspree.io/f/xpwdqkla" method="POST" id="reserveForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required placeholder="John Doe">
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="john@example.com">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="(904) 555-0000">
+              </div>
+              <div class="form-group">
+                <label for="guests">Guests</label>
+                <select id="guests" name="guests">
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="7">7 Guests</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date" required>
+              </div>
+              <div class="form-group">
+                <label for="time">Time</label>
+                <select id="time" name="time">
+                  <option value="17:00">5:00 PM</option>
+                  <option value="17:30">5:30 PM</option>
+                  <option value="18:00">6:00 PM</option>
+                  <option value="18:30">6:30 PM</option>
+                  <option value="19:00" selected>7:00 PM</option>
+                  <option value="19:30">7:30 PM</option>
+                  <option value="20:00">8:00 PM</option>
+                  <option value="20:30">8:30 PM</option>
+                  <option value="21:00">9:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="notes">Special Requests</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Allergies, celebrations, seating preference..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Request Reservation</button>
+            <p class="form-note">We'll confirm your reservation within 2 hours via email.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">Ember<span>&</span>Oak</a>
+          <p>Wood-fired modern American cuisine in the heart of Jacksonville, Florida.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <a href="#about">About</a>
+          <a href="#menu">Menu</a>
+          <a href="#hours">Hours & Location</a>
+          <a href="#reserve">Reservations</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Yelp">Yelp</a>
+          <a href="#" aria-label="TripAdvisor">TripAdvisor</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:+19045551247">(904) 555-1247</a>
+          <a href="mailto:hello@emberandoak.com">hello@emberandoak.com</a>
+          <p class="footer-addr">1247 Oak Street<br>Jacksonville, FL 32204</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Ember & Oak Kitchen. All rights reserved.</p>
+        <p class="footer-credit">Website crafted with 🔥 by <a href="#">Your Studio Name</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
